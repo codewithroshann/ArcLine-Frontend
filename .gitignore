@@ -1,0 +1,62 @@
+# File: /.gitignore
+# Root-level ignores for repo
+
+# Node modules (any package at any level)
+node_modules/
+**/node_modules/
+
+# Next.js - Use these (they cover all cases)
+.next/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / test outputs
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Env files (allow example)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Misc
+*.local
+.cache/
+.parcel-cache/
